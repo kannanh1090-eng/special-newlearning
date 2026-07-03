@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0" xml:base="https://marketplace.eclipse.org/">
+  <channel>
+    <title>Eclipse Plugins, Bundles and Products - Eclipse Marketplace | Eclipse Foundation - Explore, share, and collaborate on Eclipse Plugins, Tools, and Extensions. Discover new and popular additions to enhance your Eclipse development experience.</title>
+    <link>https://marketplace.eclipse.org/</link>
+    <description/>
+    <language>en</language>
+    
+    <item>
+  <title>YAKINDU EA-Bridge UML</title>
+  <link>https://marketplace.eclipse.org/content/yakindu-ea-bridge-uml</link>
+  <description>
+&lt;span&gt;YAKINDU EA-Bridge UML&lt;/span&gt;
+
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"&gt;  &lt;p&gt;The YAKINDU EA-Bridge supports direct model-based access to Enterprise Architect UML models from within Eclipse. Use the Marketplace Install button to install a trial version into...&lt;/p&gt;
+
+&lt;/div&gt;
+      
+&lt;span&gt;&lt;a title="View user profile." href="https://marketplace.eclipse.org/user/pschneider3gq"&gt;Patrick Schneider&lt;/a&gt;&lt;/span&gt;
+
+&lt;span&gt;&lt;time datetime="2012-08-10T04:28:20-04:00" title="Friday, August 10, 2012 - 04:28"&gt;Fri, 08/10/2012 - 04:28&lt;/time&gt;
+&lt;/span&gt;
+</description>
+  <pubDate>Fri, 10 Aug 2012 08:28:20 +0000</pubDate>
+    <dc:creator>Patrick Schneider</dc:creator>
+    <guid isPermaLink="false">369852 at https://marketplace.eclipse.org</guid>
+    </item>
+<item>
+  <title>eclipse-pmd</title>
+  <link>https://marketplace.eclipse.org/content/eclipse-pmd</link>
+  <description>
+&lt;span&gt;eclipse-pmd&lt;/span&gt;
+
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"&gt;  &lt;p&gt;The eclipse-pmd plug-in integrates the source code analyzer PMD into the Eclipse IDE. Everytime you save your work, eclipse-pmd scans your source code and looks for potential...&lt;/p&gt;
+
+&lt;/div&gt;
+      
+&lt;span&gt;&lt;a title="View user profile." href="https://marketplace.eclipse.org/user/pgrafn2q"&gt;Philip Graf&lt;/a&gt;&lt;/span&gt;
+
+&lt;span&gt;&lt;time datetime="2013-06-22T05:32:19-04:00" title="Saturday, June 22, 2013 - 05:32"&gt;Sat, 06/22/2013 - 05:32&lt;/time&gt;
+&lt;/span&gt;
+</description>
+  <pubDate>Sat, 22 Jun 2013 09:32:19 +0000</pubDate>
+    <dc:creator>Philip Graf</dc:creator>
+    <guid isPermaLink="false">932046 at https://marketplace.eclipse.org</guid>
+    </item>
+<item>
+  <title>Oxygen AI Positron</title>
+  <link>https://marketplace.eclipse.org/content/oxygen-ai-positron</link>
+  <description>
+&lt;span&gt;Oxygen AI Positron&lt;/span&gt;
+
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"&gt;  &lt;p&gt;With its unique set of features and seamless integration into the editing environment, the Oxygen AI Positron is a game-changer for technical writers, marketing professionals...&lt;/p&gt;
+
+&lt;/div&gt;
+      
+&lt;span&gt;&lt;a title="View user profile." href="https://marketplace.eclipse.org/user/omisingname6n5"&gt;OxygenXML SyncroSoft&lt;/a&gt;&lt;/span&gt;
+
+&lt;span&gt;&lt;time datetime="2025-07-03T03:38:21-04:00" title="Thursday, July 3, 2025 - 03:38"&gt;Thu, 07/03/2025 - 03:38&lt;/time&gt;
+&lt;/span&gt;
+</description>
+  <pubDate>Thu, 03 Jul 2025 07:38:21 +0000</pubDate>
+    <dc:creator>OxygenXML SyncroSoft</dc:creator>
+    <guid isPermaLink="false">6919635 at https://marketplace.eclipse.org</guid>
+    </item>
+<item>
+  <title>Checkstyle Plug-in</title>
+  <link>https://marketplace.eclipse.org/content/checkstyle-plug</link>
+  <description>
+&lt;span&gt;Checkstyle Plug-in&lt;/span&gt;
+
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"&gt;  &lt;p&gt;The Checkstyle Plugin (eclipse-cs) integrates the well-known source code analyzer Checkstyle into the Eclipse IDE. Checkstyle is a development tool to help you ensure that your...&lt;/p&gt;
+
+&lt;/div&gt;
+      
+&lt;span&gt;&lt;a title="View user profile." href="https://marketplace.eclipse.org/user/ldderitzsch74f"&gt;Lars ödderitzsch&lt;/a&gt;&lt;/span&gt;
+
+&lt;span&gt;&lt;time datetime="2005-05-26T21:03:32-04:00" title="Thursday, May 26, 2005 - 21:03"&gt;Thu, 05/26/2005 - 21:03&lt;/time&gt;
+&lt;/span&gt;
+</description>
+  <pubDate>Fri, 27 May 2005 01:03:32 +0000</pubDate>
+    <dc:creator>Lars ödderitzsch</dc:creator>
+    <guid isPermaLink="false">150 at https://marketplace.eclipse.org</guid>
+    </item>
+<item>
+  <title>SU-statemodeler</title>
+  <link>https://marketplace.eclipse.org/content/su-statemodeler</link>
+  <description>
+&lt;span&gt;SU-statemodeler&lt;/span&gt;
+
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"&gt;  &lt;p&gt;S(imple) U(ML)-statemodeler enables you to develop state-based software systems with only little programming effort. The application is easy to use and does not require any...&lt;/p&gt;
+
+&lt;/div&gt;
+      
+&lt;span&gt;&lt;a title="View user profile." href="https://marketplace.eclipse.org/user/cpauliadp"&gt;Christian Pauli&lt;/a&gt;&lt;/span&gt;
+
+&lt;span&gt;&lt;time datetime="2016-04-04T14:42:43-04:00" title="Monday, April 4, 2016 - 14:42"&gt;Mon, 04/04/2016 - 14:42&lt;/time&gt;
+&lt;/span&gt;
+</description>
+  <pubDate>Mon, 04 Apr 2016 18:42:43 +0000</pubDate>
+    <dc:creator>Christian Pauli</dc:creator>
+    <guid isPermaLink="false">2812174 at https://marketplace.eclipse.org</guid>
+    </item>
+<item>
+  <title>Code Sight (Security)</title>
+  <link>https://marketplace.eclipse.org/content/code-sight-security</link>
+  <description>
+&lt;span&gt;Code Sight (Security)&lt;/span&gt;
+
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"&gt;  &lt;p&gt;Black Duck® Code Sight™ empowers developers to capitalize on the benefits of AI coding assistants without sacrificing speed, code quality or security. It automatically identifies...&lt;/p&gt;
+
+&lt;/div&gt;
+      
+&lt;span&gt;&lt;a title="View user profile." href="https://marketplace.eclipse.org/user/lpizarro2xq"&gt;luis pizarro&lt;/a&gt;&lt;/span&gt;
+
+&lt;span&gt;&lt;time datetime="2024-10-10T17:50:11-04:00" title="Thursday, October 10, 2024 - 17:50"&gt;Thu, 10/10/2024 - 17:50&lt;/time&gt;
+&lt;/span&gt;
+</description>
+  <pubDate>Thu, 10 Oct 2024 21:50:11 +0000</pubDate>
+    <dc:creator>luis pizarro</dc:creator>
+    <guid isPermaLink="false">6262500 at https://marketplace.eclipse.org</guid>
+    </item>
+<item>
+  <title>Groovy Development Tools</title>
+  <link>https://marketplace.eclipse.org/content/groovy-development-tools</link>
+  <description>
+&lt;span&gt;Groovy Development Tools&lt;/span&gt;
+
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"&gt;  &lt;p&gt;The Groovy Development Tools (GDT) provides Eclipse and Maven (m2e) support for the Apache Groovy programming language. GDT adds full-featured IDE support including editors...&lt;/p&gt;
+
+&lt;/div&gt;
+      
+&lt;span&gt;&lt;a title="View user profile." href="https://marketplace.eclipse.org/user/aclement"&gt;Andrew Clement&lt;/a&gt;&lt;/span&gt;
+
+&lt;span&gt;&lt;time datetime="2012-07-04T13:05:41-04:00" title="Wednesday, July 4, 2012 - 13:05"&gt;Wed, 07/04/2012 - 13:05&lt;/time&gt;
+&lt;/span&gt;
+</description>
+  <pubDate>Wed, 04 Jul 2012 17:05:41 +0000</pubDate>
+    <dc:creator>Andrew Clement</dc:creator>
+    <guid isPermaLink="false">321859 at https://marketplace.eclipse.org</guid>
+    </item>
+<item>
+  <title>AI Coder for Eclipse ADT-ABAP (Claude Code, GitHub Copilot Models)- Lite </title>
+  <link>https://marketplace.eclipse.org/content/ai-coder-eclipse-adt-abap-claude-code-github-copilot-models-lite</link>
+  <description>
+&lt;span&gt;AI Coder for Eclipse ADT-ABAP (Claude Code, GitHub Copilot Models)- Lite &lt;/span&gt;
+
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"&gt;  &lt;p&gt;AXLR8 Lite adds a focused AI chat panel to Eclipse for SAP ABAP developers — free and open source under Apache 2.0. Unlike generic AI chat, AXLR8 Lite is ABAP-aware: it reads the...&lt;/p&gt;
+
+&lt;/div&gt;
+      
+&lt;span&gt;&lt;a title="View user profile." href="https://marketplace.eclipse.org/user/orientcds360"&gt;Orient CDS&lt;/a&gt;&lt;/span&gt;
+
+&lt;span&gt;&lt;time datetime="2026-06-11T10:43:02-04:00" title="Thursday, June 11, 2026 - 10:43"&gt;Thu, 06/11/2026 - 10:43&lt;/time&gt;
+&lt;/span&gt;
+</description>
+  <pubDate>Thu, 11 Jun 2026 14:43:02 +0000</pubDate>
+    <dc:creator>Orient CDS</dc:creator>
+    <guid isPermaLink="false">7525320 at https://marketplace.eclipse.org</guid>
+    </item>
+<item>
+  <title>pmd-eclipse-plugin</title>
+  <link>https://marketplace.eclipse.org/content/pmd-eclipse-plugin</link>
+  <description>
+&lt;span&gt;pmd-eclipse-plugin&lt;/span&gt;
+
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"&gt;  &lt;p&gt;PMD is a source code analyzer. It finds common programming flaws like unused variables, empty catch blocks, unnecessary object creation, and so forth. It supports Java, JavaScript...&lt;/p&gt;
+
+&lt;/div&gt;
+      
+&lt;span&gt;&lt;a title="View user profile." href="https://marketplace.eclipse.org/user/adangel"&gt;Andreas Dangel&lt;/a&gt;&lt;/span&gt;
+
+&lt;span&gt;&lt;time datetime="2016-03-05T09:48:53-05:00" title="Saturday, March 5, 2016 - 09:48"&gt;Sat, 03/05/2016 - 09:48&lt;/time&gt;
+&lt;/span&gt;
+</description>
+  <pubDate>Sat, 05 Mar 2016 14:48:53 +0000</pubDate>
+    <dc:creator>Andreas Dangel</dc:creator>
+    <guid isPermaLink="false">2755329 at https://marketplace.eclipse.org</guid>
+    </item>
+<item>
+  <title>A.L.L.Y - Advanced Local LLM Yogi</title>
+  <link>https://marketplace.eclipse.org/content/ally-advanced-local-llm-yogi</link>
+  <description>
+&lt;span&gt;A.L.L.Y - Advanced Local LLM Yogi&lt;/span&gt;
+
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"&gt;  &lt;p&gt;Meet A.L.L.Y: Your Local AI Co-Working Companion for Eclipse A.L.L.Y (Advanced Local Language Yogi) is a privacy-first, context-aware AI assistant integrated directly into your...&lt;/p&gt;
+
+&lt;/div&gt;
+      
+&lt;span&gt;&lt;a title="View user profile." href="https://marketplace.eclipse.org/user/sbentinp07"&gt;Shai Bentin&lt;/a&gt;&lt;/span&gt;
+
+&lt;span&gt;&lt;time datetime="2026-06-15T02:56:39-04:00" title="Monday, June 15, 2026 - 02:56"&gt;Mon, 06/15/2026 - 02:56&lt;/time&gt;
+&lt;/span&gt;
+</description>
+  <pubDate>Mon, 15 Jun 2026 06:56:39 +0000</pubDate>
+    <dc:creator>Shai Bentin</dc:creator>
+    <guid isPermaLink="false">7526645 at https://marketplace.eclipse.org</guid>
+    </item>
+
+  </channel>
+</rss>

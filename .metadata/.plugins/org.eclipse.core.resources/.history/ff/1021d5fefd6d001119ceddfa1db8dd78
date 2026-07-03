@@ -1,0 +1,41 @@
+package org.test;
+
+public class SampleTest {
+	
+	@BeforeClass
+	private void beforeClass() {
+		System.out.println("This is Before Class");
+	}
+	
+	@AfterClass
+	private void afterClass() {
+		System.out.println("This is After Class");
+	}
+	
+	@BeforeMethod
+	private void beforeMethod() {
+		System.out.println("This is Before Method");
+	}
+	
+	@AfterMethod
+	private void afterMethod() {
+		System.out.println("This is After Method");
+	}
+	
+	
+	@Test
+	private void test1() {
+		System.out.println("This is Test ONE");
+	}
+	
+	@Test
+	private void test2() {
+		System.out.println("This is Test TWO");
+	}
+	
+	@Test
+	private void test3() {
+		System.out.println("This is Test THREE");
+}
+
+}

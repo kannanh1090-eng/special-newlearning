@@ -1,0 +1,73 @@
+package org.test;
+
+import java.util.Date;
+
+import org.baseec.BaseClasss;
+import org.page.SignInTest;
+import org.testng.annotations.AfterClass;
+import org.testng.annotations.AfterMethod;
+import org.testng.annotations.BeforeClass;
+import org.testng.annotations.BeforeMethod;
+import org.testng.annotations.Test;
+import org.testng.asserts.SoftAssert;
+
+public class SampleTest extends BaseClasss {
+	
+	@BeforeClass
+	private void beforeClass() {
+		System.out.println("This is Before Class");
+		browserLaunch();
+		urlLaunch("https://www.instagram.com/accounts/emailsignup/?next=");
+		maximize();
+		implicitlyWait(10);
+	}
+	
+	@AfterClass
+	private void afterClass() {
+		System.out.println("This is After Class");
+	}
+	
+	@BeforeMethod
+	private void beforeMethod() {
+		System.out.println("Start Time: " + new Date());
+	}
+	
+	@AfterMethod
+	private void afterMethod() {
+		System.out.println("End Time: " + new Date());
+	}
+	
+	
+	@Test
+	private void test1() {
+		System.out.println("This is Test ONE");
+		urlLaunch("https://www.instagram.com/accounts/emailsignup/?next=");
+	    SoftAssert sa = new SoftAssert();
+	    sa.assertTrue(currentUrl().contains("/accounts"),"verify url");
+	    
+	    SignInTest si=new SignInTest();
+	    
+	    sendKeys(si.getTemail(),"testing123@yahoo.com");
+	    sa.assertEquals(getAttribute(si.getTemail()), "testing123@yahoo.co.in");
+	    
+	    sendKeys(si.getTpass(),"Test@123");
+	    sa.assertEquals(getAttribute(si.getTpass()), "Test@123");
+		
+	    sendKeys(si.getTfull(),"Tester");
+	    sa.assertEquals(getAttribute(si.getTfull()), "Automation Tester");
+	    
+	    sendKeys(si.getTuser(),"TestUser");
+	    sa.assertEquals(getAttribute(si.getTuser()), "TestUser");
+	}
+	
+	@Test
+	private void test2() {
+		System.out.println("This is Test TWO");
+	}
+	
+	@Test
+	private void test3() {
+		System.out.println("This is Test THREE");
+}
+
+}

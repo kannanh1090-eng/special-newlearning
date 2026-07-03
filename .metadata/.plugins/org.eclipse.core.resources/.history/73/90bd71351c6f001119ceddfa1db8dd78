@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+  <parameter name="email" value="testing1234@yahoo.co.in"></parameter>
+  <parameter name="password" value="Test@1234"></parameter>
+  <parameter name="username" value="Test1User1"></parameter>
+  <parameter name="fullname" value="Selenium Tester"></parameter>
+    <classes>
+      <class name="org.testappl.AppTest"/>
+      <class name="org.test.SampleTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

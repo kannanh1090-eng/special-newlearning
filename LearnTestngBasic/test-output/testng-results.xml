@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results skipped="0" failed="0" ignored="0" total="3" passed="3">
+  <reporter-output>
+  </reporter-output>
+  <suite name="Suite" duration-ms="15343" started-at="2026-06-27T16:03:42Z" finished-at="2026-06-27T16:03:57Z">
+    <groups>
+    </groups>
+    <test name="Test2" duration-ms="15343" started-at="2026-06-27T16:03:42Z" finished-at="2026-06-27T16:03:57Z">
+      <class name="org.test.SampleTest">
+        <test-method status="PASS" signature="beforeClass()[pri:0, instance:org.test.SampleTest@595b007d]" name="beforeClass" is-config="true" duration-ms="6015" started-at="2026-06-27T16:03:42Z" finished-at="2026-06-27T16:03:48Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClass -->
+        <test-method status="PASS" signature="beforeMethod()[pri:0, instance:org.test.SampleTest@595b007d]" name="beforeMethod" is-config="true" duration-ms="3" started-at="2026-06-27T16:03:48Z" finished-at="2026-06-27T16:03:48Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method status="PASS" signature="test1()[pri:0, instance:org.test.SampleTest@595b007d]" name="test1" duration-ms="2321" started-at="2026-06-27T16:03:48Z" finished-at="2026-06-27T16:03:50Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test1 -->
+        <test-method status="PASS" signature="afterMethod()[pri:0, instance:org.test.SampleTest@595b007d]" name="afterMethod" is-config="true" duration-ms="0" started-at="2026-06-27T16:03:50Z" finished-at="2026-06-27T16:03:50Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method status="PASS" signature="test2(java.lang.String, java.lang.String, java.lang.String, java.lang.String)[pri:0, instance:org.test.SampleTest@595b007d]" name="test2" duration-ms="3278" started-at="2026-06-27T16:03:50Z" finished-at="2026-06-27T16:03:53Z">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[testing1234@yahoo.co.in]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Test@1234]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Selenium Tester]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Test_1User1]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test2 -->
+        <test-method status="PASS" signature="beforeMethod()[pri:0, instance:org.test.SampleTest@595b007d]" name="beforeMethod" is-config="true" duration-ms="0" started-at="2026-06-27T16:03:50Z" finished-at="2026-06-27T16:03:50Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method status="PASS" signature="afterMethod()[pri:0, instance:org.test.SampleTest@595b007d]" name="afterMethod" is-config="true" duration-ms="0" started-at="2026-06-27T16:03:53Z" finished-at="2026-06-27T16:03:53Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method status="PASS" signature="test3(java.lang.String, java.lang.String, java.lang.String, java.lang.String)[pri:0, instance:org.test.SampleTest@595b007d]" name="test3" duration-ms="3648" started-at="2026-06-27T16:03:53Z" data-provider="login" finished-at="2026-06-27T16:03:57Z">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[testing1414@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Test@1414]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Real Tester]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Tt14T14UN]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test3 -->
+        <test-method status="PASS" signature="beforeMethod()[pri:0, instance:org.test.SampleTest@595b007d]" name="beforeMethod" is-config="true" duration-ms="0" started-at="2026-06-27T16:03:53Z" finished-at="2026-06-27T16:03:53Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method status="PASS" signature="afterClass()[pri:0, instance:org.test.SampleTest@595b007d]" name="afterClass" is-config="true" duration-ms="2" started-at="2026-06-27T16:03:57Z" finished-at="2026-06-27T16:03:57Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClass -->
+        <test-method status="PASS" signature="afterMethod()[pri:0, instance:org.test.SampleTest@595b007d]" name="afterMethod" is-config="true" duration-ms="0" started-at="2026-06-27T16:03:57Z" finished-at="2026-06-27T16:03:57Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+      </class> <!-- org.test.SampleTest -->
+    </test> <!-- Test2 -->
+  </suite> <!-- Suite -->
+</testng-results>

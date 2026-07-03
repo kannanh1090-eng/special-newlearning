@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite guice-stage="DEVELOPMENT" name="Failed suite [Suite]">
+  <test thread-count="5" name="Test2(failed)">
+    <parameter name="password" value="Test@1234"/>
+    <parameter name="fullname" value="Selenium Tester"/>
+    <parameter name="email" value="testing1234@yahoo.co.in"/>
+    <parameter name="username" value="Test_1User1"/>
+    <classes>
+      <class name="org.test.SampleTest">
+        <methods>
+          <include name="beforeMethod"/>
+          <include name="beforeClass"/>
+          <include name="afterClass"/>
+          <include name="test3" invocation-numbers="1"/>
+          <include name="afterMethod"/>
+        </methods>
+      </class> <!-- org.test.SampleTest -->
+    </classes>
+  </test> <!-- Test2(failed) -->
+</suite> <!-- Failed suite [Suite] -->
